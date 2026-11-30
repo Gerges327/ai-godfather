@@ -1,0 +1,25 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: python3 scripts/check_skill.py plugins/ai-godfather/skills/ai-godfather
+      - run: python3 -m unittest discover -s tests -p "test_*.py"
+      - name: evals.json matches tests/scenarios.md
+        run: python3 scripts/build_evals.py && git diff --exit-code evals/evals.json
+      - run: node --test tests/usage-core.test.js tests/mod-core.test.mjs
+      - run: node -e "JSON.parse(require('fs').readFileSync('extension/manifest.json'))"
+      - name: Validate and test the Claude Code plugin
+        run: |
+          npm install -g @anthropic-ai/claude-code
+          claude plugin validate .
+          claude plugin validate ./plugins/ai-godfather
+          cd plugins/ai-godfather && claude plugin test

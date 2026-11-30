@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "AI Godfather — usage bar",
+  "version": "0.1.0",
+  "description": "Always-on 5-hour and weekly usage bar on claude.ai, with optional phone alerts. Open source, no tracking.",
+  "permissions": ["storage", "notifications", "cookies"],
+  "host_permissions": ["https://claude.ai/*", "https://ntfy.sh/*"],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://claude.ai/*"],
+      "js": ["usage-core.js", "content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "options_page": "options.html",
+  "icons": { "128": "icon128.png" }
+}

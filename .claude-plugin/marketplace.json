@@ -1,0 +1,15 @@
+{
+  "name": "ai-godfather",
+  "description": "A personal AI coach for beginners, with usage bars and token saving",
+  "owner": {
+    "name": "Gerges327",
+    "url": "https://github.com/Gerges327"
+  },
+  "plugins": [
+    {
+      "name": "ai-godfather",
+      "source": "./plugins/ai-godfather",
+      "description": "Beginner coach that chooses everything for you, plus usage bar, tip chips and Lean"
+    }
+  ]
+}

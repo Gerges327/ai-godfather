@@ -1,0 +1,4 @@
+{
+  "description": "ai-godfather: usage bar, tip chips and Lean token saving",
+  "modules": ["./register.js"]
+}
