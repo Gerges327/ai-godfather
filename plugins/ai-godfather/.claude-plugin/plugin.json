@@ -1,8 +1,8 @@
 {
   "name": "ai-godfather",
   "displayName": "AI Godfather",
-  "version": "1.0.2",
-  "description": "A personal AI coach for complete beginners: it picks where to work, the settings and the exact prompt, and stays with you until the job is done. Plus a usage bar above the prompt, one-press tip chips and Lean token saving.",
+  "version": "1.1.0",
+  "description": "AI Godfather: a personal coach for complete beginners. Call it by name and it picks the settings, does the work with you step by step and stays until it's finished. Works in chat, Cowork and Claude Code.",
   "author": {
     "name": "Gerges327",
     "url": "https://github.com/Gerges327"

@@ -54,7 +54,7 @@ issue "Docs: FAQ for beginners" "good first issue" \
 issue "Test report: web extension on Chrome" "testing,good first issue" "Load the extension unpacked (README) on a Pro or Max account. Report: does the bar show, do the numbers match Settings > Usage, does it refresh within a minute? Add screenshots with private info hidden."
 issue "Test report: web extension on Microsoft Edge" "testing,good first issue" "Same as the Chrome test, on Edge (edge://extensions > Developer mode > Load unpacked)."
 issue "Port the extension to Firefox" "enhancement" "Firefox MV3 needs background.scripts instead of service_worker. Add a firefox/ manifest or a build script, and test it."
-issue "Test report: desktop widget on Windows" "testing,good first issue" "Install the plugin, use Claude Code once, run python plugins/ai-godfather/scripts/usage_widget.py, and report whether it stays on top, can be dragged, and shows fresh numbers."
+issue "Test report: desktop widget on Windows" "testing,good first issue" "Install the plugin, use Claude Code once, run python plugins/ai-godfather-bar/scripts/usage_widget.py, and report whether it stays on top, can be dragged, and shows fresh numbers."
 issue "Test report: desktop widget on macOS" "testing,good first issue" "Same as the Windows test, on macOS (it uses a small titled window there)."
 issue "Test report: usage bar on Windows" "testing,good first issue" "Install the plugin with /plugin install ai-godfather --marketplace Gerges327/ai-godfather on Windows and confirm the bar shows above the prompt after the first reply."
 
@@ -72,7 +72,7 @@ issue "Example: Check the answer on a real factual claim" "example,good first is
 issue "Example: Plan it for a real goal" "example,good first issue" "Run test T21 with your own goal and share the plan. $EX"
 
 # ---------- Lean (5) ----------
-issue "Lean A/B result on a real project" "testing,good first issue" "Run python3 plugins/ai-godfather/scripts/lean.py ab --prompt \"<a real task>\" --check \"<your test command>\" --yes on your own project (it uses real usage). Share the JSON output and your project type. Run it 3 times if you can, since one run is noisy."
+issue "Lean A/B result on a real project" "testing,good first issue" "Run python3 plugins/ai-godfather-bar/scripts/lean.py ab --prompt \"<a real task>\" --check \"<your test command>\" --yes on your own project (it uses real usage). Share the JSON output and your project type. Run it 3 times if you can, since one run is noisy."
 issue "Test report: Lean hooks on macOS" "testing,good first issue" "Install the plugin, use Claude Code for a normal session with /lean suggest, then /lean auto. Report which tips and chips appeared, whether pressing a chip put the command in the prompt box, and anything that felt wrong."
 issue "Test report: Lean hooks on Windows" "testing,good first issue" "Same as the macOS report, on Windows."
 issue "Test report: Lean hooks on Linux" "testing,good first issue" "Same as the macOS report, on Linux."

@@ -11,7 +11,7 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS = ROOT / "plugins" / "ai-godfather" / "scripts"
+SCRIPTS = ROOT / "plugins" / "ai-godfather-bar" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import lean  # noqa: E402
 import lean_hook as lh  # noqa: E402

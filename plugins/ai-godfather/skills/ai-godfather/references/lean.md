@@ -18,9 +18,9 @@ So the big wins are context, cache and effort. Short prose is a small extra.
 5. **Shrink what Claude reads**: filter long test and log output before Claude sees it (S3). Keep CLAUDE.md short (S11).
 6. **Measure**: `/usage` shows what used your limits, with recommendations (S3). `python3 scripts/lean.py ab` runs the same task with and without Lean, then compares cost and a pass/fail check.
 
-## In Claude Code (comes with the plugin)
+## In Claude Code (the AI Godfather Bar plugin)
 
-Lean starts in **suggest** mode as soon as the plugin is installed. Nothing to set up.
+Lean starts in **suggest** mode as soon as the AI Godfather Bar plugin is installed (`/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather`). Nothing else to set up.
 
 ```
 /lean           show the current mode
@@ -33,7 +33,7 @@ Lean starts in **suggest** mode as soon as the plugin is installed. Nothing to s
 - Tips are interface only: Claude never reads them, so they cost no tokens. The only thing Lean changes in what Claude reads is a trimmed command output, which is shorter than the original (S33).
 - For shorter replies too, type `/output-style concise` once (or `/config` > Output style). It keeps error reports, failing tests and warnings complete (S27).
 
-Older Claude Code (before 2.1.287): `python3 scripts/lean.py install --concise` from the plugin folder adds the same tips as classic hooks. `python3 scripts/lean.py uninstall` removes them. Both versions read the same mode file.
+Older Claude Code (before 2.1.287): `python3 scripts/lean.py install --concise` from the AI Godfather Bar plugin folder adds the same tips as classic hooks. `python3 scripts/lean.py uninstall` removes them. Both versions read the same mode file.
 
 ## Web (claude.ai)
 

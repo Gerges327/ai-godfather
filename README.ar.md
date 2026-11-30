@@ -25,7 +25,7 @@
 
 1. افتح [**Customize > Plugins**](https://claude.ai/customize/plugins) في claude.ai أو تطبيق Claude على الكمبيوتر.
 2. دوس **Add > Add marketplace** واكتب `Gerges327/ai-godfather`.
-3. ضيف **ai-godfather**، وشغّل **Sync automatically** للـ marketplace عشان التحديثات توصلك لوحدها.
+3. ضيف **AI Godfather**، وشغّل **Sync automatically** للـ marketplace عشان التحديثات توصلك لوحدها.
 
 **عشان تستخدمه، لازم تناديه باسمه.** مش هيظهر في باقي الشاتات بتوعك:
 - على الويب والكمبيوتر: اكتب <code dir="ltr">/ai-godfather</code> واختاره، وبعدين اكتب طلبك.
@@ -37,9 +37,9 @@
 |---|---|
 | **الشات** (ويب، كمبيوتر، موبايل) | المدرّب |
 | **Cowork** | المدرّب |
-| **Claude Code** (الترمينال، وتبويب Code في تطبيق الكمبيوتر، وVS Code) | المدرّب **+** بار الاستهلاك **+** زراير الاقتراحات **+** Lean لتوفير التوكنز |
+| **Claude Code** (الترمينال، وتبويب Code في تطبيق الكمبيوتر، وVS Code) | المدرّب. ولو ضفت كمان **AI Godfather Bar** هتاخد بار الاستهلاك وزراير الاقتراحات وLean لتوفير التوكنز |
 
-البار وLean معمولين كـ mod، والـ mods بتشتغل في Claude Code بس، والشات وCowork بيحمّلوا السكيل ([المصدر](https://claude.com/docs/plugins/platform-support)). ولو عايز بار استهلاك على claude.ai، ضيف إضافة المتصفح (تحت).
+البار وLean في plugin لوحده اسمه **AI Godfather Bar**، لأنهم معمولين كـ mod، والـ mods مش بتشتغل في الشات ولا Cowork ولا الجلسات اللي على السحابة ([المصدر](https://claude.com/docs/plugins/platform-support)). فصلناهم عشان المدرّب يشتغل في كل مكان. في Claude Code: <code dir="ltr">/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather</code>. ولو عايز بار استهلاك على claude.ai، ضيف إضافة المتصفح (تحت).
 
 ### التحديثات
 
@@ -54,9 +54,12 @@
 
 ```
 /plugin install ai-godfather --marketplace Gerges327/ai-godfather
+/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather
 ```
 
-وافق، واختار **Install for you**، ولو طلب <code dir="ltr">/reload-plugins</code> اكتبها. الإصدارات القديمة: <code dir="ltr">/plugin marketplace add Gerges327/ai-godfather</code> وبعدين <code dir="ltr">/plugin install ai-godfather@ai-godfather</code>. البار وLean محتاجين 2.1.287 أو أحدث (`claude update`). وعشان التحديثات توصلك لوحدها: <code dir="ltr">/plugin</code> > **Marketplaces** > ai-godfather > **Enable auto-update**.
+الأول هو المدرّب، والتاني البار وLean.
+
+وافق، واختار **Install for you**، ولو طلب <code dir="ltr">/reload-plugins</code> اكتبها. الإصدارات القديمة: <code dir="ltr">/plugin marketplace add Gerges327/ai-godfather</code> وبعدين <code dir="ltr">/plugin install ai-godfather@ai-godfather</code> و<code dir="ltr">/plugin install ai-godfather-bar@ai-godfather</code>. البار وLean محتاجين 2.1.287 أو أحدث (`claude update`). وعشان التحديثات توصلك لوحدها: <code dir="ltr">/plugin</code> > **Marketplaces** > ai-godfather > **Enable auto-update**.
 
 **مش لاقي Add marketplace:** نزّل `ai-godfather-plugin.zip` من [آخر نسخة](https://github.com/Gerges327/ai-godfather/releases/latest) واستخدم **Customize > Plugins > Add > Upload plugin**.
 
@@ -91,7 +94,7 @@
 
 **كل نصيحة ليها مصدر:** كل معلومة راجعة لصفحات Claude الرسمية ([المصادر](plugins/ai-godfather/skills/ai-godfather/references/sources.md))، والاختبارات بترفض أي نصيحة من غير مصدر. ومفيش أرقام متألفة زي "وفّر 80%".
 
-## بار الاستهلاك وLean (في Claude Code)
+## بار الاستهلاك وLean (في Claude Code، بـ AI Godfather Bar)
 
 </div>
 
@@ -130,7 +133,7 @@
 <details>
 <summary><b>بيصرف استهلاك زيادة؟</b></summary>
 
-حوالي 190 توكن في كل جلسة لوصف السكيل (الرقم ده من `claude plugin details` في Claude Code نفسه). التعليمات الطويلة مش بتتحمّل غير لما تستخدمه، وردوده قصيرة. والبار واقتراحات Lean مش بيصرفوا حاجة، لأن Claude مش بيشوفهم.
+حوالي 130 توكن في كل جلسة لوصف السكيل (الرقم ده من `claude plugin details` في Claude Code نفسه). التعليمات الطويلة مش بتتحمّل غير لما تستخدمه، وردوده قصيرة. والبار واقتراحات Lean مش بيصرفوا حاجة، لأن Claude مش بيشوفهم.
 </details>
 
 <details>

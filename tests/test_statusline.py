@@ -10,7 +10,7 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS = ROOT / "plugins" / "ai-godfather" / "scripts"
+SCRIPTS = ROOT / "plugins" / "ai-godfather-bar" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import install_statusline as inst  # noqa: E402
 from usage_statusline import bar, render  # noqa: E402

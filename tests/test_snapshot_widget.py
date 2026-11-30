@@ -9,7 +9,7 @@ from pathlib import Path
 from unittest import mock
 
 ROOT = Path(__file__).resolve().parent.parent
-SCRIPTS = ROOT / "plugins" / "ai-godfather" / "scripts"
+SCRIPTS = ROOT / "plugins" / "ai-godfather-bar" / "scripts"
 sys.path.insert(0, str(SCRIPTS))
 import usage_statusline as sl  # noqa: E402
 import usage_widget as uw  # noqa: E402

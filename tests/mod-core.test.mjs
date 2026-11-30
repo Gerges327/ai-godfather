@@ -3,7 +3,7 @@ import assert from 'node:assert/strict'
 import {
   bar, untilText, meterSegments, newAlerts, trimText, pickLang, snapshot, turnTips, cooled,
   normalizeMode, switchMessage, chips, lineCount,
-} from '../plugins/ai-godfather/hooks/core.mjs'
+} from '../plugins/ai-godfather-bar/hooks/core.mjs'
 
 const NOW = Date.parse('2026-11-25T10:00:00Z')
 

@@ -14,6 +14,7 @@ mkdir -p dist
 rm -f dist/ai-godfather-plugin.zip dist/ai-godfather.zip dist/usage-bar-extension.zip
 # The plugin zip holds the folder's contents, so exactly one .claude-plugin/plugin.json sits at its root.
 (cd "$PLUGIN" && zip -qr ../../dist/ai-godfather-plugin.zip . -x '*.DS_Store' -x '*__pycache__*')
+# The bar is a Claude Code mod: install it with /plugin, not as an upload.
 (cd "$PLUGIN/skills" && zip -qr ../../../dist/ai-godfather.zip ai-godfather -x '*.DS_Store')
 (cd extension && zip -qr ../dist/usage-bar-extension.zip . -x '*.DS_Store')
 echo "Built dist/ai-godfather-plugin.zip, dist/ai-godfather.zip and dist/usage-bar-extension.zip"

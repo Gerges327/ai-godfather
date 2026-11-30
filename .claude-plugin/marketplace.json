@@ -9,7 +9,12 @@
     {
       "name": "ai-godfather",
       "source": "./plugins/ai-godfather",
-      "description": "Beginner coach that chooses everything for you, plus usage bar, tip chips and Lean"
+      "description": "The beginner coach. Works in chat, Cowork and Claude Code."
+    },
+    {
+      "name": "ai-godfather-bar",
+      "source": "./plugins/ai-godfather-bar",
+      "description": "Claude Code only: usage bar, tip chips and Lean token saving."
     }
   ]
 }

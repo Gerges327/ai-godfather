@@ -1,7 +1,7 @@
 import { expect, mock, test } from 'claude-code/testing'
 
 const BAND = {
-  plugin: 'ai-godfather',
+  plugin: 'ai-godfather-bar',
   component: 'AbovePrompt',
   viewport: { columns: 120, rows: 40 },
   props: {

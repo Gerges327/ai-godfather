@@ -1,0 +1,21 @@
+{
+  "name": "ai-godfather-bar",
+  "displayName": "AI Godfather Bar",
+  "version": "1.1.0",
+  "description": "Claude Code only: a usage bar above the prompt (5-hour, weekly, context, cache), one-press tip chips and Lean token saving. Pairs with the AI Godfather coach.",
+  "author": {
+    "name": "Gerges327",
+    "url": "https://github.com/Gerges327"
+  },
+  "homepage": "https://github.com/Gerges327/ai-godfather",
+  "repository": "https://github.com/Gerges327/ai-godfather",
+  "license": "MIT",
+  "keywords": [
+    "usage",
+    "limits",
+    "tokens",
+    "lean",
+    "claude-code",
+    "mod"
+  ]
+}

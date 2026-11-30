@@ -19,12 +19,15 @@ jobs:
         run: |
           TAG=$(git tag --list 'v*' --sort=-v:refname | head -1)
           if [ -z "$TAG" ]; then echo "No release tag yet"; exit 0; fi
-          VERSION=$(python3 -c "import json;print(json.load(open('plugins/ai-godfather/.claude-plugin/plugin.json'))['version'])")
-          if ! git diff --quiet "$TAG" HEAD -- plugins/ai-godfather && [ "v$VERSION" = "$TAG" ]; then
-            echo "::error::plugins/ai-godfather changed since $TAG but plugin.json is still $VERSION. Bump the version."
-            exit 1
-          fi
-          echo "OK: $TAG -> v$VERSION"
+          for P in ai-godfather ai-godfather-bar; do
+            VERSION=$(python3 -c "import json;print(json.load(open('plugins/$P/.claude-plugin/plugin.json'))['version'])")
+            OLD=$(git show "$TAG:plugins/$P/.claude-plugin/plugin.json" 2>/dev/null | python3 -c "import json,sys;print(json.load(sys.stdin)['version'])" 2>/dev/null || echo none)
+            if ! git diff --quiet "$TAG" HEAD -- "plugins/$P" && [ "$VERSION" = "$OLD" ]; then
+              echo "::error::plugins/$P changed since $TAG but its version is still $VERSION. Bump it."
+              exit 1
+            fi
+            echo "OK: $P $OLD -> $VERSION"
+          done
       - name: evals.json matches tests/scenarios.md
         run: python3 scripts/build_evals.py && git diff --exit-code evals/evals.json
       - run: node --test tests/usage-core.test.js tests/mod-core.test.mjs
@@ -34,4 +37,5 @@ jobs:
           npm install -g @anthropic-ai/claude-code
           claude plugin validate .
           claude plugin validate ./plugins/ai-godfather
-          cd plugins/ai-godfather && claude plugin test
+          claude plugin validate ./plugins/ai-godfather-bar
+          cd plugins/ai-godfather-bar && claude plugin test

@@ -31,7 +31,7 @@
 
 1. Open [**Customize > Plugins**](https://claude.ai/customize/plugins) in claude.ai or the Claude desktop app.
 2. Click **Add > Add marketplace** and type `Gerges327/ai-godfather`.
-3. Add **ai-godfather**, and turn on **Sync automatically** for the marketplace so you always get the latest version.
+3. Add **AI Godfather**, and turn on **Sync automatically** for the marketplace so you always get the latest version.
 
 **To use it, call it by name.** It stays out of your other chats:
 - Web and desktop: type `/ai-godfather` and pick it, then your request.
@@ -43,9 +43,9 @@ It's saved to your account, so you don't install it again in each app ([how plug
 |---|---|
 | **Chat** (web, desktop, mobile) | The coach |
 | **Cowork** | The coach |
-| **Claude Code** (terminal, desktop Code tab, VS Code) | The coach **+** live usage bar **+** one-press tip chips **+** Lean token saving |
+| **Claude Code** (terminal, desktop Code tab, VS Code) | The coach. Add **AI Godfather Bar** too for the live usage bar, one-press tip chips and Lean token saving |
 
-The bar and Lean are a Claude Code mod; chat and Cowork load the plugin's skill ([platform support](https://claude.com/docs/plugins/platform-support)). For a usage bar on claude.ai, add the [browser extension](#usage-bar-on-claudeai-chrome-edge).
+The bar and Lean are a separate plugin, **AI Godfather Bar**, because they're a Claude Code mod and chat, Cowork and cloud sessions can't run mods ([platform support](https://claude.com/docs/plugins/platform-support)). Keeping them apart lets the coach work everywhere. In Claude Code: `/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather`. For a usage bar on claude.ai, add the [browser extension](#usage-bar-on-claudeai-chrome-edge).
 
 ### Updates
 
@@ -60,9 +60,10 @@ New versions reach you without reinstalling:
 
 ```
 /plugin install ai-godfather --marketplace Gerges327/ai-godfather
+/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather
 ```
 
-Confirm, choose **Install for you**, and type `/reload-plugins` if it asks. Older Claude Code: `/plugin marketplace add Gerges327/ai-godfather`, then `/plugin install ai-godfather@ai-godfather`. The bar and Lean need Claude Code 2.1.287+ (`claude update`). Third-party marketplaces don't auto-update by default: `/plugin` > **Marketplaces** > ai-godfather > **Enable auto-update**.
+The first is the coach, the second the usage bar and Lean. Confirm, choose **Install for you**, and type `/reload-plugins` if it asks. Older Claude Code: `/plugin marketplace add Gerges327/ai-godfather`, then `/plugin install ai-godfather@ai-godfather` and `/plugin install ai-godfather-bar@ai-godfather`. The bar and Lean need Claude Code 2.1.287+ (`claude update`). Third-party marketplaces don't auto-update by default: `/plugin` > **Marketplaces** > ai-godfather > **Enable auto-update**.
 
 **No marketplace option:** download `ai-godfather-plugin.zip` from [the latest release](https://github.com/Gerges327/ai-godfather/releases/latest) and use **Customize > Plugins > Add > Upload plugin**.
 
@@ -108,7 +109,7 @@ You answer a question or two and say what you think. The coach does the work in 
 
 **Sourced, not guessed:** every tip traces back to official Claude docs ([sources](plugins/ai-godfather/skills/ai-godfather/references/sources.md)), and CI rejects a tip without one. No made-up "save 80%" numbers.
 
-## Usage bar and Lean (Claude Code)
+## Usage bar and Lean (Claude Code, AI Godfather Bar)
 
 <p align="center"><img src="assets/usage-band.png" alt="Layout of the usage band above Claude Code's prompt: 5-hour and weekly bars, context, cache time, and tip chips" width="100%"></p>
 
@@ -137,9 +138,9 @@ It reads the same numbers as Settings > Usage with your own session; nothing lea
 <details>
 <summary><b>More: desktop widget, phone alerts, classic status line</b></summary>
 
-- **Desktop widget:** `python3 plugins/ai-godfather/scripts/usage_widget.py` shows a small always-on-top box, fed by the numbers the plugin saves to `~/.claude/ai-godfather/latest.json`.
+- **Desktop widget:** `python3 plugins/ai-godfather-bar/scripts/usage_widget.py` shows a small always-on-top box, fed by the numbers the plugin saves to `~/.claude/ai-godfather/latest.json`.
 - **Phone alerts at 50/80/95%:** put `{"ntfy_topic": "your-long-random-topic"}` in `~/.claude/ai-godfather/config.json`, or set it in the extension's options, and subscribe in the free [ntfy](https://ntfy.sh) app.
-- **Older Claude Code:** `python3 plugins/ai-godfather/scripts/install_statusline.py` adds a classic status line, and `python3 plugins/ai-godfather/scripts/lean.py install` adds Lean as classic hooks.
+- **Older Claude Code:** `python3 plugins/ai-godfather-bar/scripts/install_statusline.py` adds a classic status line, and `python3 plugins/ai-godfather-bar/scripts/lean.py install` adds Lean as classic hooks.
 
 </details>
 
@@ -158,7 +159,7 @@ More: [tests/scenarios.md](tests/scenarios.md) (33 scenarios, run automatically 
 <details>
 <summary><b>Does it cost extra usage?</b></summary>
 
-About 190 tokens per session for the skill's description (Claude Code's own `claude plugin details` figure). The coach loads its longer instructions only when you use it, and it keeps replies short. The bar and Lean tips cost nothing: Claude never sees them.
+About 130 tokens per session for the skill's description (Claude Code's own `claude plugin details` figure). The coach loads its longer instructions only when you use it, and it keeps replies short. The bar and Lean tips cost nothing: Claude never sees them.
 </details>
 
 <details>

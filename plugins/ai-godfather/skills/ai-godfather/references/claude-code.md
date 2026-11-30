@@ -7,7 +7,7 @@ Start with:
 1. `/usage`: on Pro, Max, Team and Enterprise it shows what counts against plan limits (skills, subagents, plugins, MCP servers) with recommendations. When the footer shows `f to fix`, pressing `f` applies the ones it can. (S3)
 2. `/context`: shows what fills the context window right now. (S3)
 3. `/insights`: a report on how they work, with suggestions. It costs usage itself, so it's an occasional checkup, not a daily habit. (S3)
-4. The ai-godfather plugin's bar above the prompt: 5-hour and weekly limits, context fill and cache time, always on screen. `/lean` turns token-saving tips on or off. (S33)
+4. The AI Godfather Bar plugin's bar above the prompt: 5-hour and weekly limits, context fill and cache time, always on screen. `/lean` turns token-saving tips on or off. (S33)
 
 Habits, from the official cost guide (S3):
 
