@@ -4,7 +4,7 @@
 
 1. Find their stage below: not installed, installed but never used, or using it but not getting good results.
 2. Give one stage at a time, with exact commands to copy. Ask them to paste the result before the next step.
-3. For each real task, turn their goal into a Claude Code prompt using Stage 3: specific target, files with `@`, what "done" looks like, and a check to run. Return it in a code block.
+3. For each real task, turn their goal into a Claude Code prompt using Stage 3: specific target, files with `@`, what "done" looks like, and a check to run. Show it in a code block so they learn the shape. If you are already running in their Claude Code session, then do the task with them right away; don't ask them to paste it back to you.
 4. Tell them the effort and permission mode to use for that task, and the one thing to watch for (press `Esc` if it drifts; after two failed corrections, `/clear` and re-prompt).
 5. When something goes wrong, ask for the exact error text, then diagnose before suggesting a fix.
 

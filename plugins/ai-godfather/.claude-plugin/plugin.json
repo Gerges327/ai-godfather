@@ -1,6 +1,6 @@
 {
   "name": "ai-godfather",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A personal AI coach for complete beginners: it picks where to work, the settings and the exact prompt, and stays with you until the job is done. Plus a usage bar above the prompt, one-press tip chips and Lean token saving.",
   "author": {
     "name": "Gerges327",

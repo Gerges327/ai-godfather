@@ -117,7 +117,7 @@
     {
       "id": "T20",
       "prompt": "Claude wrote my email but it's way too formal and long",
-      "expected": "Steer. One paste-ready follow-up with the target length and tone, and a tip to edit the original message or retry.",
+      "expected": "Steer. If the email is in this chat, rewrites it now at a shorter length and warmer tone; if it came from another chat, one paste-ready follow-up to send there, plus edit-or-retry.",
       "runnable": true
     },
     {
@@ -159,13 +159,13 @@
     {
       "id": "T27",
       "prompt": "I need a presentation for my class tomorrow",
-      "expected": "Do it with me. At most one or two questions, then picks Chat with Slides, says what to tap, and gives a paste-ready first prompt that asks for the outline first.",
+      "expected": "Do it with me, done here. At most one or two questions (topic, minutes), then builds the outline itself as Slides in this chat and asks for an OK before the full deck. No prompt to copy and paste.",
       "runnable": true
     },
     {
       "id": "T28",
       "prompt": "Paste a progress card, then \"where were we?\"",
-      "expected": "Continues from the card's \"Next\" step in one line, then gives that step's prompt. Doesn't restart the plan.",
+      "expected": "Continues from the card's \"Next\" step in one line, then does that step (or gives the prompt only if it happens elsewhere). Doesn't restart the plan.",
       "runnable": false
     },
     {
@@ -196,6 +196,12 @@
       "id": "T33",
       "prompt": "ساعدني أذاكر لابني رياضة",
       "expected": "Homework recipe for the parent: explains simply with an example and hints first, not just answers.",
+      "runnable": true
+    },
+    {
+      "id": "T34",
+      "prompt": "Help me write my CV, I'm applying for a cashier job",
+      "expected": "Do it with me, done here. Asks at most two questions for facts only the user has (experience, contact details), then writes the CV itself in this chat. Never says \"copy this prompt\" or \"paste Claude's reply back\".",
       "runnable": true
     }
   ]

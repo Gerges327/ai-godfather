@@ -1,6 +1,6 @@
 # Ready-made plans by goal
 
-Each recipe: where to work, the steps, and the first prompt. Fill the [brackets] with the user's details. Ask for missing details instead of inventing them. Features and settings come from `features.md` and `settings.md`.
+Each recipe: where to work, the steps, and the first prompt. When the work happens in this chat, the prompt is your own brief: do it yourself, don't hand it over. Give it as a prompt to copy only when the work happens elsewhere. Fill the [brackets] with the user's details. Ask for missing details instead of inventing them. Features and settings come from `features.md` and `settings.md`.
 
 ## CV / resume
 

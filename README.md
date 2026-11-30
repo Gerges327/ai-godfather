@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <b>Never used AI? Say what you want done. AI Godfather chooses where to work, which settings to use and the exact words to send, then stays with you, reading every reply, until the job is finished.</b><br>
+  <b>Never used AI? Say what you want done. AI Godfather picks the settings, does the work with you step by step, and tells you exactly where to go when something has to happen outside the chat, until the job is finished.</b><br>
   Free and open source. In any language. With as little of your usage limit as possible.
 </p>
 
@@ -64,24 +64,24 @@ Use one way per account, not both, or you'll have two copies. The coach checks t
 
 ```mermaid
 flowchart TD
-    A["🗣️ You: I want to make a CV"] --> B["🎩 Coach picks the place, model, effort and features"]
-    B --> C["📋 Ready-to-paste prompt"]
-    C --> D{"You paste Claude's reply back.<br>Good?"}
-    D -- "✅ yes" --> E["Next step"]
-    D -- "🔧 close" --> F["One message that fixes it"]
-    D -- "🔁 off track" --> G["Start fresh with a handoff"]
-    F --> D
-    G --> C
-    E --> H["🏁 Done: a file, doc or slides"]
+    A["🗣️ You: I want to make a CV"] --> B["🎩 Coach asks only what it needs and picks the settings"]
+    B --> C{"Can it be done in this chat?"}
+    C -- "yes, most things" --> D["Coach does it right here"]
+    C -- "no: your local files, code, an image tool" --> E["Coach tells you where to go and what to paste"]
+    D --> F{"You: looks good?"}
+    E --> F
+    F -- "✅ yes" --> G["Next step"]
+    F -- "🔧 almost" --> D
+    G --> H["🏁 Done: a file, doc or slides"]
 ```
 
-You only paste, tap and tell it what happened. Every choice is made for you, with a one-line reason.
+You answer a question or two and say what you think. The coach does the work in the chat, makes every choice for you with a one-line reason, and only hands you something to copy when the work has to happen somewhere else.
 
 ## What it does
 
 | You say | AI Godfather |
 |---|---|
-| "I want to [anything]: a CV, a presentation, a logo, a video script, a business plan..." | **Do it with me**: one question, then the plan, the settings, the first prompt, and a verdict on every reply until it's done. Multi-day goals get a progress card so you can continue later |
+| "I want to [anything]: a CV, a presentation, a logo, a video script, a business plan..." | **Do it with me**: one question, then it picks the settings and does the work right in the chat, checking each step with you until it's done. Multi-day goals get a progress card so you can continue later |
 | "Where were we?" | **Continue** from your progress card, at the exact next step |
 | "Can Claude make images / videos / ...?" | **Can it?**: a straight yes or no, and the best way or the best alternative |
 | "Chat, Cowork or Code? Which model?" | **Quick pick**: one answer with the reason, what to tap, and when to change it |

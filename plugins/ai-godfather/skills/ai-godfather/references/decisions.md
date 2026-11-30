@@ -29,12 +29,23 @@ If one missing fact changes the plan (for example, they never said which job the
 | Web search | Only when the answer must be current (S37) | |
 | Output | Ask Claude for the finished thing in its final form: a file, a doc, slides (S20, S36) | |
 
-Say it like this (in the user's language):
+Say it like this (in the user's language).
+
+When the work can happen in this chat (most of the time):
 
 ```
-Do it here: [place], because [reason].
-Pick: [model], effort [level]. [Turn on X only if needed.]
-Then paste this: [prompt]
+I'll do it right here.
+[Only if needed:] First, [turn on X / switch effort to Y]: tap [exact place], then say "done".
+[One question, only for a fact only you have.]
+```
+
+When it must happen elsewhere (their local files, a code repo, an image tool, a fresh chat):
+
+```
+This one goes in [place], because [reason].
+Open it: [exact taps]. Pick: [model], effort [level].
+Paste this there: [prompt]
+Then tell me what you got.
 ```
 
 ## When to change course (tell the user these up front, in one or two lines)
