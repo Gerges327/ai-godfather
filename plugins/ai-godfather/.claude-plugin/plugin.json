@@ -1,7 +1,7 @@
 {
   "name": "ai-godfather",
   "displayName": "AI Godfather",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "AI Godfather: a personal coach for complete beginners. Call it by name and it picks the settings, does the work with you step by step and stays until it's finished. Works in chat, Cowork and Claude Code.",
   "author": {
     "name": "Gerges327",

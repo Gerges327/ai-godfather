@@ -45,7 +45,7 @@ It's saved to your account, so you don't install it again in each app ([how plug
 | **Cowork** | The coach |
 | **Claude Code** (terminal, desktop Code tab, VS Code) | The coach. Add **AI Godfather Bar** too for the live usage bar, one-press tip chips and Lean token saving |
 
-The bar and Lean are a separate plugin, **AI Godfather Bar**, because they're a Claude Code mod and chat, Cowork and cloud sessions can't run mods ([platform support](https://claude.com/docs/plugins/platform-support)). Keeping them apart lets the coach work everywhere. In Claude Code: `/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather`. For a usage bar on claude.ai, add the [browser extension](#usage-bar-on-claudeai-chrome-edge).
+The bar and Lean are a separate plugin, **AI Godfather Bar**: they're a Claude Code mod, which only Claude Code draws, and chat ignores hooks ([platform support](https://claude.com/docs/plugins/platform-support)). Keeping the coach free of hooks means nothing can switch it off wherever it loads. In Claude Code: `/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather`. For a usage bar on claude.ai, add the [browser extension](#usage-bar-on-claudeai-chrome-edge).
 
 ### Updates
 
@@ -109,7 +109,7 @@ You answer a question or two and say what you think. The coach does the work in 
 
 **Sourced, not guessed:** every tip traces back to official Claude docs ([sources](plugins/ai-godfather/skills/ai-godfather/references/sources.md)), and CI rejects a tip without one. No made-up "save 80%" numbers.
 
-## Usage bar and Lean (Claude Code, AI Godfather Bar)
+## Usage bar and Lean (Claude Code)
 
 <p align="center"><img src="assets/usage-band.png" alt="Layout of the usage band above Claude Code's prompt: 5-hour and weekly bars, context, cache time, and tip chips" width="100%"></p>
 

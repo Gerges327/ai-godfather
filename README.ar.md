@@ -39,7 +39,7 @@
 | **Cowork** | المدرّب |
 | **Claude Code** (الترمينال، وتبويب Code في تطبيق الكمبيوتر، وVS Code) | المدرّب. ولو ضفت كمان **AI Godfather Bar** هتاخد بار الاستهلاك وزراير الاقتراحات وLean لتوفير التوكنز |
 
-البار وLean في plugin لوحده اسمه **AI Godfather Bar**، لأنهم معمولين كـ mod، والـ mods مش بتشتغل في الشات ولا Cowork ولا الجلسات اللي على السحابة ([المصدر](https://claude.com/docs/plugins/platform-support)). فصلناهم عشان المدرّب يشتغل في كل مكان. في Claude Code: <code dir="ltr">/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather</code>. ولو عايز بار استهلاك على claude.ai، ضيف إضافة المتصفح (تحت).
+البار وLean في plugin لوحده اسمه **AI Godfather Bar**، لأنهم معمولين كـ mod، والـ mod بيظهر في Claude Code بس، والشات بيتجاهل الـ hooks ([المصدر](https://claude.com/docs/plugins/platform-support)). وفصلناهم عشان المدرّب يفضل من غير hooks، فمفيش حاجة تقفله في أي مكان. في Claude Code: <code dir="ltr">/plugin install ai-godfather-bar --marketplace Gerges327/ai-godfather</code>. ولو عايز بار استهلاك على claude.ai، ضيف إضافة المتصفح (تحت).
 
 ### التحديثات
 

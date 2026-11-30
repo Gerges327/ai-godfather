@@ -6,7 +6,7 @@ Adds to Claude Code:
 - **💡 Tips**: one press puts a ready prompt in the prompt box (ask the coach, start fresh, shorter answers, check this answer, improve my request). Nothing is sent until you press Enter.
 - **Lean**: token-saving tips as chips, such as `▶ /compact` when the context gets big. `/lean auto` also trims huge command output (errors kept, full copy saved) and asks before a costly `/model` switch. Claude never reads the tips, so they cost no tokens.
 
-It's a separate plugin from the AI Godfather coach because it's a Claude Code mod: chat, Cowork and cloud sessions can't run it, and keeping it apart means the coach works everywhere.
+It's a separate plugin from the AI Godfather coach because it's a Claude Code mod: only Claude Code draws it, and keeping the coach free of hooks means nothing can switch the coach off wherever it loads.
 
 ## Install
 

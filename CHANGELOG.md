@@ -1,11 +1,15 @@
 # Changelog
 
+## v1.1.1 (2026-11-30)
+
+- Corrected the explanation of the split, fixed the README navigation link, and the first-run setup no longer runs in cloud workspaces.
+
 ## v1.1.0 (2026-11-30)
 
 - **Split into two plugins** in the same marketplace:
   - **AI Godfather** (`ai-godfather`): the coach, for chat, Cowork and Claude Code.
   - **AI Godfather Bar** (`ai-godfather-bar`): the usage bar, tip chips and Lean, Claude Code only.
-- Why: a plugin that carries a mod is switched off entirely in sessions that can't run mods (Claude's cloud sessions reported "this plugin entry is off here: it comes with hooks … of a kind it cannot run"), so the coach never loaded there. Without the mod, the coach loads everywhere.
+- Why: in a Claude session the whole plugin entry was switched off, with a message that it "comes with hooks other than the ones this session registered". Only Claude Code draws a mod and chat ignores hooks, so the coach now carries no hooks at all and nothing in it can trigger that.
 - The coach now offers to install AI Godfather Bar in Claude Code.
 
 ## v1.0.2 (2026-11-30)
