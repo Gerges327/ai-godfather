@@ -1,5 +1,7 @@
 # Contributing / إزاي تشارك
 
+**New to GitHub?** Follow [Your first contribution in 10 minutes](docs/first-contribution.md) ([بالعربي](docs/first-contribution.ar.md)). No coding, all in the browser.
+
 Thanks for helping people get more out of Claude! / شكراً إنك بتساعد!
 
 ## 1. Pick an issue / اختار issue

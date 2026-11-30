@@ -182,7 +182,7 @@ Claude changes often. Open an [issue](https://github.com/Gerges327/ai-godfather/
 
 ## Contributing
 
-You don't need to code. The most useful help: translations, tested examples, test reports from your device, and sourced tips. Start with [CONTRIBUTING.md](CONTRIBUTING.md).
+You don't need to code. Pick a [good first issue](https://github.com/Gerges327/ai-godfather/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and follow [Your first contribution in 10 minutes](docs/first-contribution.md): all in the browser. Translations, test reports from your device, new plans and sourced tips are the most useful help. More in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## About
 
