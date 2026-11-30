@@ -63,17 +63,16 @@ Use one way per account, not both, or you'll have two copies. The coach checks t
 ## How it works
 
 ```mermaid
-flowchart LR
-    A["You: I want to make a CV"] --> B["Coach picks: where, model, effort, features"]
-    B --> C["Ready-to-paste prompt"]
-    C --> D["You paste Claude's reply back"]
-    D --> E{"Good?"}
-    E -- "✅ yes" --> F["Next step"]
-    E -- "🔧 close" --> G["One message that fixes it"]
-    E -- "🔁 off track" --> H["Start fresh with a handoff"]
-    G --> D
-    H --> C
-    F --> I["Done: file, doc or slides"]
+flowchart TD
+    A["🗣️ You: I want to make a CV"] --> B["🎩 Coach picks the place, model, effort and features"]
+    B --> C["📋 Ready-to-paste prompt"]
+    C --> D{"You paste Claude's reply back.<br>Good?"}
+    D -- "✅ yes" --> E["Next step"]
+    D -- "🔧 close" --> F["One message that fixes it"]
+    D -- "🔁 off track" --> G["Start fresh with a handoff"]
+    F --> D
+    G --> C
+    E --> H["🏁 Done: a file, doc or slides"]
 ```
 
 You only paste, tap and tell it what happened. Every choice is made for you, with a one-line reason.
