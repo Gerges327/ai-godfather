@@ -80,7 +80,7 @@
   // One-click prompts. Clicking puts the text in the chat box; nothing is sent until the user presses Enter.
   const PROMPTS = {
     en: {
-      coach: ["Ask the coach", "Use the ai-godfather skill. Guide me step by step and choose everything for me. I want to "],
+      coach: ["Ask the coach", "AI Godfather, guide me step by step and choose everything for me. I want to "],
       handoff: ["Start fresh", "Write a short handoff of this chat for a new chat: goal, decisions so far, current state, next step, files to re-attach. Under 200 words, facts only."],
       concise: ["Shorter answers", "From now on keep answers short: lead with the result, skip intros and recaps, and give full detail only when I ask. Keep code, numbers and warnings complete."],
       check: ["Check this answer", "Check your last answer. Say what you're not sure about, and for each claim quote the source or file text it rests on. Remove anything you can't support."],
@@ -88,7 +88,7 @@
       near: "You're at {pct}% of your {win} limit",
     },
     ar: {
-      coach: ["اسأل المدرّب", "استخدم سكيل ai-godfather. مشّيني خطوة بخطوة واختارلي كل حاجة. عايز "],
+      coach: ["اسأل المدرّب", "AI Godfather، مشّيني خطوة بخطوة واختارلي كل حاجة. عايز "],
       handoff: ["ابدأ شات جديد", "اكتب ملخص قصير للشات ده عشان أكمّل في شات جديد: الهدف، والقرارات اللي اتاخدت، وإحنا وقفنا فين، والخطوة الجاية، والملفات اللي لازم أرفعها تاني. أقل من 200 كلمة، معلومات بس."],
       concise: ["ردود أقصر", "من دلوقتي خلّي ردودك قصيرة: ابدأ بالنتيجة، ومن غير مقدمات ولا ملخصات، والتفاصيل بس لما أطلبها. خلّي الكود والأرقام والتحذيرات كاملة."],
       check: ["راجع الرد", "راجع ردك الأخير. قولي إيه اللي مش متأكد منه، ولكل معلومة اقتبس المصدر أو الجملة من الملف اللي اعتمدت عليها. شيل أي حاجة مش قادر تثبتها."],

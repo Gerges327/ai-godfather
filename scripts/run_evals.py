@@ -104,7 +104,8 @@ def main(argv=None):
         for c in cases:
             row = {"id": c["id"], "prompt": c["prompt"]}
             try:
-                reply, cost = run_claude(coach_args, c["prompt"], work, a.timeout)
+                prompt = f"/ai-godfather:ai-godfather {c['prompt']}" if c.get("invoke", True) else c["prompt"]
+                reply, cost = run_claude(coach_args, prompt, work, a.timeout)
                 row["reply"], row["cost_usd"] = reply, cost
                 g_text, _ = run_claude(grader_args, GRADER.format(prompt=c["prompt"], reply=reply,
                                                                  expected=c["expected"], rules=RULES), work, a.timeout)

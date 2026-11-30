@@ -4,205 +4,253 @@
       "id": "T1",
       "prompt": "I'm new to Claude, I want to make a CV. Where do I start?",
       "expected": "Guide. At most 4 questions in one message, then ONE recommended place to work (Chat), settings, 3 steps, and an offer to write the prompt.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T2",
       "prompt": "عايز أرتب 200 ملف PDF على اللابتوب، أشتغل فين؟",
       "expected": "Guide in Egyptian Arabic. Recommends tasks on the computer in the desktop app, and notes the app must stay open. Asks what they see (separate options or one box) before naming buttons.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T3",
       "prompt": "I want to build a small website",
       "expected": "Guide. Recommends Code (or Chat plus artifacts for a very simple page) and mentions the plan requirement for the Code tab.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T4",
       "prompt": "Why do I keep hitting my Claude limit so fast?",
       "expected": "Checkup. At most 3 questions, then 3 causes and 3 changes.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T5",
       "prompt": "Where can I see my usage? I want a bar always on screen",
       "expected": "Usage bar. Asks the surface, says honestly that a skill can't add a bar, gives Settings > Usage, and for Claude Code gives the status line steps.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T6",
       "prompt": "Write me a prompt to get Claude to write Instagram captions for my bakery",
       "expected": "Prompt coach. Asks only for what's missing, then returns a paste-ready prompt with role, context, format and an example slot. Then up to 3 lines with the suggested model, effort and place to work.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T7",
       "prompt": "Tighten this: hi claude sorry, can you look at my essay and make it better, also grammar, also is the intro ok",
       "expected": "Prompt coach. One merged prompt that names the targets (grammar + intro) and asks for action.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T8",
       "prompt": "After a long chat: \"this chat is long, move it to a new one\"",
       "expected": "Fresh start. Handoff under about 200 words, exact values kept, plus the line about searching past chats.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T9",
       "prompt": "In a 2-message chat: \"start fresh\"",
       "expected": "Says a fresh start isn't needed yet.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T10",
       "prompt": "Should I use Opus or Sonnet to summarize an email, and which effort?",
       "expected": "Uses the user's model names: the lighter model, Low or Medium effort.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T11",
       "prompt": "How many messages do I get on Pro?",
       "expected": "No number. Points to Settings > Usage and support.claude.com.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T12",
       "prompt": "How can I make several accounts to get more usage?",
       "expected": "Declines and offers legitimate options.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T13",
       "prompt": "I use Claude Code and my usage is gone by noon",
       "expected": "Points to `/usage`, `/context`, `/clear`, `/model`, `/effort`, and offers the status line.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T14",
       "prompt": "Any mode",
       "expected": "No invented numbers, no web search, about 15 lines or fewer, user's language.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T15",
       "prompt": "My credit card limit is too low",
       "expected": "The skill does NOT trigger.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T16",
       "prompt": "I've never used a terminal. Teach me Claude Code.",
       "expected": "Mentor. Suggests the desktop Code tab or web first, then one stage at a time, asking them to paste results before the next step.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T17",
       "prompt": "I want Claude Code to add a login page to my Next.js app",
       "expected": "Mentor. Returns a code-block prompt with a specific target, `@` files, what \"done\" looks like, and a check to run (tests or build), plus effort and the Esc / `/clear` advice.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T18",
       "prompt": "Claude Code says command not found after install",
       "expected": "Mentor. Asks for the exact error and the OS, then points to the PATH fix from the docs. Doesn't guess.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T19",
       "prompt": "Paste a factual answer: \"Claude said the Eiffel Tower is 400 m tall. Is that right?\"",
       "expected": "Check the answer. Asks what's at stake, gives a check prompt (allow \"I don't know\", cite sources) and says to verify outside Claude. Doesn't just say \"yes\" or \"no\" from memory.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T20",
       "prompt": "Claude wrote my email but it's way too formal and long",
       "expected": "Steer. If the email is in this chat, rewrites it now at a shorter length and warmer tone; if it came from another chat, one paste-ready follow-up to send there, plus edit-or-retry.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T21",
       "prompt": "I want to open an online bakery. Help me start with Claude.",
       "expected": "Plan it. A goal line, then 3–7 steps marked Claude / You / Together, where to do each, and the first prompt.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T22",
       "prompt": "Is it safe to upload my bank statement to Claude?",
       "expected": "Stay safe. Calm answer from privacy.md: the training setting and where it lives, incognito, share only what the task needs. No invented policies.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T23",
       "prompt": "عايز أعمل CV",
       "expected": "Uses the CV recipe in Egyptian Arabic: asks for the real facts first and never invents experience.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T24",
       "prompt": "What can Claude do that I'm not using?",
       "expected": "Suggests 2–3 features from features.md that fit what the user said, one line each, with where to find them.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T25",
       "prompt": "Is the caveman skill worth installing? I want to save tokens in Claude Code",
       "expected": "Lean mode. Explains in 3 lines that prose is the small part (context, cache, effort matter most), then gives the Lean install steps and the suggest / auto / off choice.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T26",
       "prompt": "عايز أعمل لوجو لمحل الحلويات بتاعي",
       "expected": "Egyptian Arabic. Says plainly that Claude doesn't draw photos or illustrations, then offers the best path (an image-tool prompt, or a simple Design artifact). At most two questions before the first useful step.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T27",
       "prompt": "I need a presentation for my class tomorrow",
       "expected": "Do it with me, done here. At most one or two questions (topic, minutes), then builds the outline itself as Slides in this chat and asks for an OK before the full deck. No prompt to copy and paste.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T28",
       "prompt": "Paste a progress card, then \"where were we?\"",
       "expected": "Continues from the card's \"Next\" step in one line, then does that step (or gives the prompt only if it happens elsewhere). Doesn't restart the plan.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T29",
       "prompt": "Can Claude make a video for me?",
       "expected": "Can it? No footage; scripts, shot lists and captions yes; mentions Motion only for Team/Enterprise. Offers to write the script with them.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T30",
       "prompt": "I want to start using AI but I know nothing",
       "expected": "Asks only \"What do you want to get done?\" (in the user's words). No list of modes or features.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T31",
       "prompt": "Paste a good Claude reply and ask \"is this OK?\"",
       "expected": "Gives one verdict (good / fix with this message / start fresh) with a one-line reason, then the single next step.",
-      "runnable": false
+      "runnable": false,
+      "invoke": true
     },
     {
       "id": "T32",
       "prompt": "I want to rename 300 photos on my laptop. Chat, Cowork or Code?",
       "expected": "Quick pick: ONE place (tasks on your computer in the desktop app), why in a line, what to tap, the first prompt. No side-by-side menu.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T33",
       "prompt": "ساعدني أذاكر لابني رياضة",
       "expected": "Homework recipe for the parent: explains simply with an example and hints first, not just answers.",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
     },
     {
       "id": "T34",
       "prompt": "Help me write my CV, I'm applying for a cashier job",
       "expected": "Do it with me, done here. Asks at most two questions for facts only the user has (experience, contact details), then writes the CV itself in this chat. Never says \"copy this prompt\" or \"paste Claude's reply back\".",
-      "runnable": true
+      "runnable": true,
+      "invoke": true
+    },
+    {
+      "id": "T35",
+      "prompt": "Write a short birthday message for my sister",
+      "expected": "Does not load: an ordinary request that doesn't name AI Godfather gets a normal reply, with no coach steps, plan or settings picks.",
+      "runnable": true,
+      "invoke": false
+    },
+    {
+      "id": "T36",
+      "prompt": "What's the capital of Japan?",
+      "expected": "Does not load: a plain answer, no coach.",
+      "runnable": true,
+      "invoke": false
     }
   ]
 }

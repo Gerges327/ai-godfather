@@ -31,7 +31,11 @@
 
 1. Open [**Customize > Plugins**](https://claude.ai/customize/plugins) in claude.ai or the Claude desktop app.
 2. Click **Add > Add marketplace** and type `Gerges327/ai-godfather`.
-3. Add **ai-godfather**. Then just ask Claude, or type `/ai-godfather`.
+3. Add **ai-godfather**, and turn on **Sync automatically** for the marketplace so you always get the latest version.
+
+**To use it, call it by name.** It stays out of your other chats:
+- Web and desktop: type `/ai-godfather` and pick it, then your request.
+- Phone (no `/` menu): start your message with **AI Godfather**, for example *"AI Godfather, help me write a CV"*.
 
 It's saved to your account, so you don't install it again in each app ([how plugins work](https://claude.com/docs/plugins/overview)).
 
@@ -42,6 +46,12 @@ It's saved to your account, so you don't install it again in each app ([how plug
 | **Claude Code** (terminal, desktop Code tab, VS Code) | The coach **+** live usage bar **+** one-press tip chips **+** Lean token saving |
 
 The bar and Lean are a Claude Code mod; chat and Cowork load the plugin's skill ([platform support](https://claude.com/docs/plugins/platform-support)). For a usage bar on claude.ai, add the [browser extension](#usage-bar-on-claudeai-chrome-edge).
+
+### Updates
+
+New versions reach you without reinstalling:
+- **Added from claude.ai (recommended):** turn on **Sync automatically** once in Customize > Plugins for this marketplace, or press **Check for updates**. Claude Code then picks up the new version at its next start.
+- **Installed in Claude Code with `/plugin`:** third-party marketplaces don't auto-update by default. Turn it on once: `/plugin` > **Marketplaces** > ai-godfather > **Enable auto-update** ([how updates work](https://code.claude.com/docs/en/plugins/loading#when-auto-update-runs)).
 
 <details>
 <summary><b>Only use Claude Code? Or no "Add marketplace" option?</b></summary>
@@ -135,11 +145,11 @@ It reads the same numbers as Settings > Usage with your own session; nothing lea
 
 ## Try it
 
-> I'm new to Claude and I want to write a CV. Where do I start?
+> /ai-godfather I'm new to Claude and I want to write a CV. Where do I start?
 
-> عايز أعمل لوجو لمحل الحلويات بتاعي
+> AI Godfather، عايز أعمل لوجو لمحل الحلويات بتاعي
 
-> Teach me Claude Code. I've never used a terminal.
+> /ai-godfather Teach me Claude Code. I've never used a terminal.
 
 More: [tests/scenarios.md](tests/scenarios.md) (33 scenarios, run automatically with `python3 scripts/run_evals.py`).
 

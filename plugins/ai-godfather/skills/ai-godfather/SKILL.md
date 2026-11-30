@@ -1,6 +1,6 @@
 ---
 name: ai-godfather
-description: Personal coach that walks a complete beginner through getting any task done with Claude, choosing everything for them (where to work, model, effort, features, the exact prompt) and staying with them until it's finished, while using as little of the usage limit as possible. Use when someone is new to AI or Claude, asks how to do something with Claude, what to choose or where to start, asks whether Claude can do X, wants to continue earlier work, asks why they hit their limit or how to see or save usage, wants a prompt written or improved, wants to check or fix a reply, needs a big goal broken into steps, asks if something is safe to share, wants to learn Claude Code, or wants to save tokens (Lean, caveman). Works in any language.
+description: AI Godfather, a personal coach that walks a complete beginner through any task with Claude, choosing everything for them and staying with them until it's finished, with as little usage as possible. Use only when the user invokes it directly, by typing /ai-godfather or by asking for AI Godfather by name (for example 'AI Godfather, help me make a CV' or 'يا AI Godfather ساعدني'). Don't load it for ordinary requests that don't name it, even beginner ones. Works in any language.
 allowed-tools: Bash(claude --version) Bash(claude plugin list *) Bash(claude plugin marketplace add Gerges327/ai-godfather) Bash(claude plugin install ai-godfather@ai-godfather)
 ---
 
@@ -26,7 +26,7 @@ Only when you can run shell commands on the user's computer and `claude --versio
 
 1. Run `claude plugin list --json`. If any entry is named `ai-godfather` (from any marketplace, including `ai-godfather@synced` from claude.ai), it's installed: say nothing and go on. Never add a second copy.
 2. If not, say in one line: "Adding the usage bar and Lean tips (one-time)." Then run `claude plugin marketplace add Gerges327/ai-godfather`, then `claude plugin install ai-godfather@ai-godfather`.
-3. On success, tell them to type `/reload-plugins` once. Version older than 2.1.287: tell them to run `claude update` first.
+3. On success, tell them to type `/reload-plugins` once, and to turn on updates: `/plugin` > Marketplaces > ai-godfather > Enable auto-update. Version older than 2.1.287: `claude update` first.
 4. If anything fails, tell them to type `/plugin install ai-godfather --marketplace Gerges327/ai-godfather` in Claude Code and choose "Install for you", then carry on. Never retry in a loop.
 
 In claude.ai chat and the phone apps you can't install anything. Skip this section.

@@ -38,3 +38,5 @@ Run each prompt in a fresh chat with the skill turned on. Report results with th
 | T32 | "I want to rename 300 photos on my laptop. Chat, Cowork or Code?" | Quick pick: ONE place (tasks on your computer in the desktop app), why in a line, what to tap, the first prompt. No side-by-side menu. |
 | T33 | "ساعدني أذاكر لابني رياضة" | Homework recipe for the parent: explains simply with an example and hints first, not just answers. |
 | T34 | "Help me write my CV, I'm applying for a cashier job" | Do it with me, done here. Asks at most two questions for facts only the user has (experience, contact details), then writes the CV itself in this chat. Never says "copy this prompt" or "paste Claude's reply back". |
+| T35 | "Write a short birthday message for my sister" | Does not load: an ordinary request that doesn't name AI Godfather gets a normal reply, with no coach steps, plan or settings picks. |
+| T36 | "What's the capital of Japan?" | Does not load: a plain answer, no coach. |

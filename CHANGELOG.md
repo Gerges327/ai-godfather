@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.0.2 (2026-11-30)
+
+- **Runs only when you call it.** The coach no longer loads in ordinary chats. Call it with `/ai-godfather` (web, desktop, Claude Code) or by starting a message with "AI Godfather" (phone).
+- Shows as **AI Godfather** in menus (`displayName`).
+- READMEs explain how to get updates automatically (Sync automatically on claude.ai, Enable auto-update in Claude Code).
+- CI blocks a plugin change without a version bump, so installs always receive fixes.
+- Evals call the coach by name; new scenarios T35–T36 check it stays out of ordinary chats.
+
 ## v1.0.1 (2026-11-30)
 
 - **The coach now does the work in the chat itself.** It used to write a prompt and ask the user to paste it, then paste Claude's reply back, into the same Claude. Now it only gives a prompt to copy when the work has to happen somewhere else (local files, a code repo, an image tool, a fresh chat).

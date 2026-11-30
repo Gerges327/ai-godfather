@@ -26,8 +26,10 @@ else:
 class BuildEvalsTests(unittest.TestCase):
     def test_parses_table_and_marks_context_rows(self):
         cases = build_evals.parse('| T1 | "Hi there" | Guide. |\n| T8 | After a long chat: "x" | y |\n| T5 | "a | b" | c |')
-        self.assertEqual(cases[0], {"id": "T1", "prompt": "Hi there", "expected": "Guide.", "runnable": True})
+        self.assertEqual(cases[0], {"id": "T1", "prompt": "Hi there", "expected": "Guide.", "runnable": True, "invoke": True})
         self.assertFalse(cases[1]["runnable"])
+        neg = build_evals.parse('| T9 | "hello" | Does not load: plain reply. |')
+        self.assertFalse(neg[0]["invoke"])
 
     def test_repo_scenarios_build(self):
         cases = build_evals.parse((ROOT / "tests" / "scenarios.md").read_text(encoding="utf-8"))

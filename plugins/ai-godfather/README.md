@@ -5,7 +5,7 @@ Install it once and everything starts by itself:
 - **Usage bar above the prompt**: 5-hour and weekly limits with reset times, context fill, and how long the prompt cache stays warm. Data comes from Claude Code itself (Pro and Max show the limit bars after the first reply).
 - **💡 Tips**: one press puts a ready prompt in the prompt box (start fresh, shorter answers, check this answer, improve my request). Nothing is sent until you press Enter.
 - **Lean**: token-saving tips as chips, such as `▶ /compact` when the context gets big. `/lean auto` also trims huge command output (errors kept, full copy saved) and asks before a costly `/model` switch. Tips are interface only, so Claude never reads them.
-- **The ai-godfather skill**: a step-by-step coach for beginners, in any language. Type `/ai-godfather` or just ask.
+- **The ai-godfather skill**: a step-by-step coach for beginners, in any language. Call it by name: type `/ai-godfather` (or `/ai-godfather:ai-godfather` in Claude Code), or start a message with "AI Godfather". It doesn't load in other chats.
 
 ## Install
 

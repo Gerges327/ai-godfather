@@ -25,7 +25,11 @@
 
 1. افتح [**Customize > Plugins**](https://claude.ai/customize/plugins) في claude.ai أو تطبيق Claude على الكمبيوتر.
 2. دوس **Add > Add marketplace** واكتب `Gerges327/ai-godfather`.
-3. ضيف **ai-godfather**. وبعد كده اسأل Claude عادي، أو اكتب <code dir="ltr">/ai-godfather</code>.
+3. ضيف **ai-godfather**، وشغّل **Sync automatically** للـ marketplace عشان التحديثات توصلك لوحدها.
+
+**عشان تستخدمه، لازم تناديه باسمه.** مش هيظهر في باقي الشاتات بتوعك:
+- على الويب والكمبيوتر: اكتب <code dir="ltr">/ai-godfather</code> واختاره، وبعدين اكتب طلبك.
+- على الموبايل (مفيهوش قايمة /): ابدأ رسالتك بـ **AI Godfather**، زي: *"AI Godfather، ساعدني أعمل CV"*.
 
 بيتحفظ على حسابك، فمش محتاج تثبّته تاني في كل تطبيق ([إزاي الـ plugins بتشتغل](https://claude.com/docs/plugins/overview)).
 
@@ -36,6 +40,12 @@
 | **Claude Code** (الترمينال، وتبويب Code في تطبيق الكمبيوتر، وVS Code) | المدرّب **+** بار الاستهلاك **+** زراير الاقتراحات **+** Lean لتوفير التوكنز |
 
 البار وLean معمولين كـ mod، والـ mods بتشتغل في Claude Code بس، والشات وCowork بيحمّلوا السكيل ([المصدر](https://claude.com/docs/plugins/platform-support)). ولو عايز بار استهلاك على claude.ai، ضيف إضافة المتصفح (تحت).
+
+### التحديثات
+
+النسخ الجديدة بتوصلك من غير ما تثبّت تاني:
+- **لو ضفته من claude.ai (الطريقة المفضّلة):** شغّل **Sync automatically** مرة واحدة من Customize > Plugins للـ marketplace ده، أو دوس **Check for updates**. وClaude Code بياخد النسخة الجديدة أول ما يفتح.
+- **لو ثبّته في Claude Code بـ <code dir="ltr">/plugin</code>:** التحديث التلقائي مقفول من الأول للـ marketplaces اللي مش تبع Anthropic. شغّله مرة واحدة: <code dir="ltr">/plugin</code> > **Marketplaces** > ai-godfather > **Enable auto-update**.
 
 <details>
 <summary><b>بتستخدم Claude Code بس؟ أو مش لاقي Add marketplace؟</b></summary>
@@ -109,11 +119,11 @@
 
 ## جرّبه
 
-> أنا جديد على Claude وعايز أعمل CV. أبدأ منين؟
+> <code dir="ltr">/ai-godfather</code> أنا جديد على Claude وعايز أعمل CV. أبدأ منين؟
 
-> عايز أعمل لوجو لمحل الحلويات بتاعي
+> AI Godfather، عايز أعمل لوجو لمحل الحلويات بتاعي
 
-> علّمني Claude Code، أنا عمري ما استخدمت الترمينال
+> <code dir="ltr">/ai-godfather</code> علّمني Claude Code، أنا عمري ما استخدمت الترمينال
 
 ## أسئلة شائعة
 

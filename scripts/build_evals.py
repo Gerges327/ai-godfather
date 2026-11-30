@@ -23,6 +23,8 @@ def parse(text):
             "prompt": q.group(1) if q else prompt.strip(),
             "expected": expected.strip(),
             "runnable": bool(q) and cid not in NEEDS_CONTEXT,
+            # The coach loads only when called by name, so evals call it; "Does not load" rows check it stays out.
+            "invoke": not expected.strip().startswith("Does not load"),
         })
     return cases
 
