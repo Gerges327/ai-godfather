@@ -2,6 +2,11 @@ name: release
 on:
   push:
     tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Version to publish, e.g. v1.0.0"
+        required: true
 permissions:
   contents: write
 jobs:
@@ -18,5 +23,6 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" dist/ai-godfather-plugin.zip dist/ai-godfather.zip dist/usage-bar-extension.zip \
-            --title "$GITHUB_REF_NAME" --notes-file .github/release-notes.md
+          TAG="${{ inputs.tag || github.ref_name }}"
+          gh release create "$TAG" --target "$GITHUB_SHA" dist/ai-godfather-plugin.zip dist/ai-godfather.zip dist/usage-bar-extension.zip \
+            --title "$TAG" --notes-file .github/release-notes.md
