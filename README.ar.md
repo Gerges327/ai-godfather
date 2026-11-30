@@ -25,7 +25,7 @@
 
 1. افتح [**Customize > Plugins**](https://claude.ai/customize/plugins) في claude.ai أو تطبيق Claude على الكمبيوتر.
 2. دوس **Add > Add marketplace** واكتب `Gerges327/ai-godfather`.
-3. ضيف **ai-godfather**. وبعد كده اسأل Claude عادي، أو اكتب `/ai-godfather`.
+3. ضيف **ai-godfather**. وبعد كده اسأل Claude عادي، أو اكتب <code dir="ltr">/ai-godfather</code>.
 
 بيتحفظ على حسابك، فمش محتاج تثبّته تاني في كل تطبيق ([إزاي الـ plugins بتشتغل](https://claude.com/docs/plugins/overview)).
 
@@ -46,7 +46,7 @@
 /plugin install ai-godfather --marketplace Gerges327/ai-godfather
 ```
 
-وافق، واختار **Install for you**، ولو طلب `/reload-plugins` اكتبها. الإصدارات القديمة: `/plugin marketplace add Gerges327/ai-godfather` وبعدين `/plugin install ai-godfather@ai-godfather`. البار وLean محتاجين 2.1.287 أو أحدث (`claude update`). وعشان التحديثات توصلك لوحدها: `/plugin` > **Marketplaces** > ai-godfather > **Enable auto-update**.
+وافق، واختار **Install for you**، ولو طلب <code dir="ltr">/reload-plugins</code> اكتبها. الإصدارات القديمة: <code dir="ltr">/plugin marketplace add Gerges327/ai-godfather</code> وبعدين <code dir="ltr">/plugin install ai-godfather@ai-godfather</code>. البار وLean محتاجين 2.1.287 أو أحدث (`claude update`). وعشان التحديثات توصلك لوحدها: <code dir="ltr">/plugin</code> > **Marketplaces** > ai-godfather > **Enable auto-update**.
 
 **مش لاقي Add marketplace:** نزّل `ai-godfather-plugin.zip` من [آخر نسخة](https://github.com/Gerges327/ai-godfather/releases/latest) واستخدم **Customize > Plugins > Add > Upload plugin**.
 
@@ -97,7 +97,7 @@
   - زرار `▶ /effort medium` لو سايب `max` على شغل عادي.
   - في وضع auto: بيقصّر نتايج الأوامر الضخمة، ويسيب الأخطاء، ويحفظ نسخة كاملة.
 
-`/lean suggest` (الأساسي: اقتراحات بس) · `/lean auto` (كمان بيقصّر ويسأل) · `/lean off` · و`/meter` بيخفي البار. الاقتراحات بتظهر في الواجهة بس، وClaude مش بيقراها، فمش بتصرف توكنز.
+<code dir="ltr">/lean suggest</code> (الأساسي: اقتراحات بس) · <code dir="ltr">/lean auto</code> (كمان بيقصّر ويسأل) · <code dir="ltr">/lean off</code> · و<code dir="ltr">/meter</code> بيخفي البار. الاقتراحات بتظهر في الواجهة بس، وClaude مش بيقراها، فمش بتصرف توكنز.
 
 ### بار الاستهلاك على claude.ai (Chrome وEdge)
 
