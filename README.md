@@ -20,7 +20,8 @@
   <a href="#what-it-does">What it does</a> ·
   <a href="#usage-bar-and-lean-claude-code">Usage bar &amp; Lean</a> ·
   <a href="#faq">FAQ</a> ·
-  <a href="README.ar.md">العربي</a>
+  <a href="README.ar.md">العربي</a> ·
+  <a href="README.ja.md">日本語</a>
 </p>
 
 ---
